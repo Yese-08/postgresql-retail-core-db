@@ -9,7 +9,7 @@ GROUP BY mes
 ORDER BY mes;
 
 
--- 2. Crear función que valida, descuenta stock y actualiza ventas.total
+--Funcion tigger descuenta stock y actualiza ventas.total
 CREATE OR REPLACE FUNCTION public.procesar_detalle_venta()
     RETURNS trigger
     LANGUAGE 'plpgsql'
